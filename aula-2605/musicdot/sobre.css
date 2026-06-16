@@ -1,0 +1,28 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  color: #2f4f4f;
+}
+
+h1 {
+  background-color: #8da0b6;
+  color: #ffffff;
+}
+
+h2 {
+  border-bottom: 2px solid #000000;
+  color: #4b0082;
+}
+
+p {
+  color: #8b0000;
+}
+
+figcaption {
+  color: #006400;
+}
+
+figure {
+  text-align: center;
+  background-color: #d9e2ec;
+  border: 1px solid #d3d3d3;
+}
